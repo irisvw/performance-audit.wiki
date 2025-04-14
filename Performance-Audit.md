@@ -1,5 +1,5 @@
-# Performance Audit
 Ik heb een audit uitgevoerd voor de website https://www.broodjeben.com/.
+
 ## Lighthouse Test
 De test is uitgevoerd in incognito modus zodat extensies de score niet beïnvloeden.
 
@@ -24,7 +24,7 @@ De test is uitgevoerd in incognito modus zodat extensies de score niet beïnvloe
 #### Waarschuwingen
 - **Image elements do not have explicit width and height:** Specificeer een hoogte en breedte op afbeeldingen om layout shifts te voorkomen. Dit verbetert de Cumulative Layout Shift score.
 - **Serve static assets with an efficient cache policy:** Sla afbeeldingen op op het apparaat van de gebruiker zodat ze niet elke keer opnieuw geladen hoeven te worden.
-- **Ensure text remains visible during webfont load:** 
+- **Ensure text remains visible during webfont load:** Sommige browsers verbergen
 - **Some third-party resources can be lazy loaded with a facade :** 
 - **Does not use passive listeners to improve scrolling performance:** 
 - **Defer offscreen images :** 
@@ -36,6 +36,7 @@ De test is uitgevoerd in incognito modus zodat extensies de score niet beïnvloe
 - **User Timing marks and measures:** 
 - **Avoid non-composited animations:** 
 - **Avoid chaining critical req**:
+
 #### Passed audits:
 - **Minify CSS:** 
 - **Initial server response time was short:** 
