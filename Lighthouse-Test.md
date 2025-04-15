@@ -1,16 +1,13 @@
-Ik heb een audit uitgevoerd voor de website https://www.broodjeben.com/.
+Ik heb een audit uitgevoerd voor de website https://www.broodjeben.com/. De test is uitgevoerd in incognito modus zodat extensies de score niet beïnvloeden.
 
-## Lighthouse Test
-De test is uitgevoerd in incognito modus zodat extensies de score niet beïnvloeden.
-
-### Desktop
-#### Score
+## Desktop
+### Score
 ![image](https://github.com/user-attachments/assets/a2b023e3-1318-46aa-9f4c-1144a939c487)
 
-#### Diagnostics
+### Diagnostics
 ![image](https://github.com/user-attachments/assets/9fbd7471-0467-47db-9281-e1ec9c52bfbe)
 
-#### Problemen
+### Problemen
 - **Avoid large layout shifts:** Probeer te voorkomen dat de layout van de pagina verandert wanneer er meer content ingeladen wordt.
 - **Enable text compression:** Tekstbestanden, zoals scripts en stylesheets, kunnen gecompressed worden om het formaat van het bestand te verkleinen.
 - **Reduce unused CSS:** Verwijder CSS die niet gebruikt wordt of laadt het pas wanneer het nodig is.
@@ -22,10 +19,7 @@ De test is uitgevoerd in incognito modus zodat extensies de score niet beïnvloe
 - **Minify JavaScript:** Haal witruimte en onnodige code uit JavaScript bestanden om deze bestanden kleiner te maken.
 - **Reduce unused JavaScript:** Verwijder JavaScript die niet gebruikt wordt of laadt het pas wanneer het nodig is.
 
-
-
-
-#### Waarschuwingen
+### Waarschuwingen
 - **Image elements do not have explicit width and height:** Specificeer een hoogte en breedte op afbeeldingen om layout shifts te voorkomen. Dit verbetert de Cumulative Layout Shift score.
 - **Serve static assets with an efficient cache policy:** Sla afbeeldingen op op het apparaat van de gebruiker zodat ze niet elke keer opnieuw geladen hoeven te worden.
 - **Ensure text remains visible during webfont load:** Sommige browsers verbergen
@@ -41,7 +35,7 @@ De test is uitgevoerd in incognito modus zodat extensies de score niet beïnvloe
 - **Avoid non-composited animations:** 
 - **Avoid chaining critical req**:
 
-#### Passed audits:
+### Passed audits
 - **Minify CSS:** 
 - **Initial server response time was short:** 
 - **Avoid multiple page redirects:** 
@@ -58,11 +52,11 @@ De test is uitgevoerd in incognito modus zodat extensies de score niet beïnvloe
 - **Has a ``<meta name="viewport">`` tag with width or initial-scale:** 
 - **Page didn't prevent back/forward cache restoration:** 
 
-### Mobile
-#### Score
+## Mobile
+### Score
 ![image](https://github.com/user-attachments/assets/506ca744-3b34-4597-9664-83c47ad49430)
 
-#### Verschillen
+### Verschillen
 - Broodjeben scoort veel beter op desktop dan op mobiel. De first en de largest contentful paint duren respectievelijk 1 en 1.5 seconden, in plaats van 10 en 29.
 - Op desktop lijkt layout shift een probleem te zijn - op mobiel juist weer helemaal niet.
 - Ik merk dat ik telkens hele andere resultaten krijg. De score varieert van ongeveer 40 naar 60, en het is onduidelijk waar het verschil vandaan komt. De ene keer is layout shift wel een probleem, de andere keer niet. Dit maakt het lastig om onderzoek te verrichten.
