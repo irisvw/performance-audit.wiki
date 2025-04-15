@@ -22,25 +22,25 @@ Ik heb een audit uitgevoerd voor de website https://www.broodjeben.com/. De test
 ### Waarschuwingen
 - **Image elements do not have explicit width and height:** Specificeer een hoogte en breedte op afbeeldingen om layout shifts te voorkomen. Dit verbetert de Cumulative Layout Shift score.
 - **Serve static assets with an efficient cache policy:** Sla afbeeldingen op op het apparaat van de gebruiker zodat ze niet elke keer opnieuw geladen hoeven te worden.
-- **Ensure text remains visible during webfont load:** Sommige browsers verbergen
-- **Some third-party resources can be lazy loaded with a facade :** 
-- **Does not use passive listeners to improve scrolling performance:** 
-- **Defer offscreen images :** 
-- **Efficiently encode images:** 
-- **Avoid serving legacy JavaScript to modern browsers:** 
-- **Avoid enormous network payloads:** 
-- **Minimize third-party usage:** 
+- **Ensure text remains visible during webfont load:** Sommige browsers verbergen tekst terwijl het font wordt geladen. Gebruik font-display om dit te voorkomen.
+- **Some third-party resources can be lazy loaded with a facade :** Vervang derde partij content met statische elementen die niet functioneel zijn. Laad deze vervolgens als ermee geinteract wordt.
+- **Does not use passive listeners to improve scrolling performance:** Markeer touch en wheel event listeners als passive.
+- **Defer offscreen images:** Stel het laden van afbeeldingen die (nog) niet zichtbaar zijn uit totdat alle kritieke content is geladen. 
+- **Efficiently encode images:** Compress je JPGs.
+- **Avoid serving legacy JavaScript to modern browsers:** Laad geen verouderde JavaScript code als dat niet nodig is.
+- **Avoid enormous network payloads:** Zorg ervoor dat het laden van je pagina niet teveel data kost.
+- **Minimize third-party usage:** Code van derde partijen zoals Facebook en Google kunnen je laadtijden verhogen.
 - **Avoid long main-thread tasks:** 
 - **User Timing marks and measures:** 
 - **Avoid non-composited animations:** 
-- **Avoid chaining critical req**:
+- **Avoid chaining critical requests**:
 
 ### Passed audits
-- **Minify CSS:** 
+- **Minify CSS:** Haal witruimte en onnodige code uit CSS bestanden om deze bestanden kleiner te maken.
 - **Initial server response time was short:** 
 - **Avoid multiple page redirects:** 
 - **Use HTTP/2:** 
-- **Use video formats for animated content:** 
+- **Use video formats for animated content:** Gebruik MPEG4 of WebM in plaats van gifs voor geanimeerde content.
 - **Remove duplicate modules in JavaScript bundles:** 
 - **Preload Largest Contentful paint image:** 
 - **Avoids an excessive DOM size:** 
